@@ -1,0 +1,18 @@
+# -*- mode: conf -*-
+
+[Unit]
+Description=InfluxDB stats exporter for Prometheus.
+Documentation=https://github.com/prometheus/influxdb_exporter
+After=network.target
+
+[Service]
+EnvironmentFile=-/etc/default/influxdb_exporter
+User=prometheus
+ExecStart=/usr/bin/influxdb_exporter $INFLUXDB_EXPORTER_OPTS
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=on-failure
+RestartSec=5s
+
+
+[Install]
+WantedBy=multi-user.target
