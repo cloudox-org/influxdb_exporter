@@ -3,7 +3,7 @@
 %global group prometheus
 
 Name: influxdb_exporter
-Version: 0.12.0
+Version: 0.12.1
 Release: 1%{?dist}
 Summary: InfluxDB stats exporter for Prometheus.
 License: ASL 2.0
@@ -54,5 +54,7 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
+* Thu Apr 09 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.1
+- Initial packaging for the 0.12.1 branch
 * Thu Apr 09 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.0
 - Initial packaging for the 0.12.0 branch
