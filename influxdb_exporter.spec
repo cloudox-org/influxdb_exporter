@@ -4,8 +4,8 @@
 
 Name: influxdb_exporter
 Version: 0.12.1
-Release: 1%{?dist}
-Summary: InfluxDB stats exporter for Prometheus.
+Release: 2%{?dist}
+Summary: Prometheus exporter for InfluxDB metrics
 License: ASL 2.0
 URL:     https://github.com/prometheus/influxdb_exporter
 
@@ -54,7 +54,10 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Thu Apr 09 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.1
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.1-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Thu Apr 09 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.1-1
 - Initial packaging for the 0.12.1 branch
-* Thu Apr 09 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.0
+* Thu Apr 09 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.0-1
 - Initial packaging for the 0.12.0 branch
